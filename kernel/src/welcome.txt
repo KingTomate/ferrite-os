@@ -1,0 +1,14 @@
+Welcome to Ferrite OS!
+
+This whole system was written from scratch in Rust: the bootloader,
+the kernel, the drivers, the desktop, the network stack and the browser.
+There is no Linux or Windows code inside.
+
+Things to try
+- Press the Windows key to open the Start menu, then just type.
+- Drag a window to the left or right edge to snap it.
+- Press Alt+Tab to switch windows, Alt+F4 to close one.
+- Right-click the desktop or a file for more actions.
+- Open Settings to change the colors, wallpaper and keyboard layout.
+
+Your files are saved to the virtual disk automatically.
